@@ -1,0 +1,15 @@
+pandas
+numpy
+scikit-learn
+nltk
+streamlit
+joblib
+wordcloud
+matplotlib
+seaborn
+fastapi
+uvicorn
+requests
+python-multipart
+Pillow
+opencv-python-headless
